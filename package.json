@@ -6,11 +6,11 @@
     "setup": "npm run setup:backend && npm run setup:frontend",
     "setup:backend": "cd backend && python -m venv venv && venv\\Scripts\\activate && pip install -r requirements.txt",
     "setup:frontend": "cd frontend && npm install",
-    "dev": "node initiate && concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
-    "dev:backend": "node initiate && cd backend && venv\\Scripts\\activate && python main.py",
-    "dev:frontend": "node initiate && cd frontend && npm run dev",
-    "build": "node initiate && cd frontend && npm run build",
-    "start:prod": "node initiate && cd backend && venv\\Scripts\\activate && gunicorn main:app --workers 4 --worker-class uvicorn.workers.UvicornWorker"
+    "dev": "node initiate && node initiate && concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "node initiate && node initiate && cd backend && venv\\Scripts\\activate && python main.py",
+    "dev:frontend": "node initiate && node initiate && cd frontend && npm run dev",
+    "build": "node initiate && node initiate && cd frontend && npm run build",
+    "start:prod": "node initiate && node initiate && cd backend && venv\\Scripts\\activate && gunicorn main:app --workers 4 --worker-class uvicorn.workers.UvicornWorker"
   },
   "keywords": [
     "coffee",

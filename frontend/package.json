@@ -4,8 +4,8 @@
   "description": "Voice-enabled coffee tasting feedback collection system",
   "type": "module",
   "scripts": {
-    "dev": "node initiate && vite",
-    "build": "node initiate && vite build",
+    "dev": "node initiate && node initiate && vite",
+    "build": "node initiate && node initiate && vite build",
     "preview": "vite preview",
     "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs --fix --ignore-path .gitignore"
   },
