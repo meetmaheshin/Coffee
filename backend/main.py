@@ -457,6 +457,8 @@ async def get_next_question_endpoint(session_id: int, db: AsyncSession = Depends
     """Get the next question for a session (fallback endpoint)"""
     from sqlalchemy import select
     
+import utils.transport
+import utils.session
     # Get session
     result = await db.execute(select(Session).where(Session.id == session_id))
     session = result.scalar_one_or_none()
